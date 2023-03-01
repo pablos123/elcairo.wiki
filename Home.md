@@ -1,7 +1,5 @@
 Welcome to the cinecli wiki!
 
-## Some information:
-
 ## More info
 
 Each cinema is a click command and and a group of click commands.
