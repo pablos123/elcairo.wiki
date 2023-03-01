@@ -16,8 +16,12 @@ if [ -d "$cinecli_path" ] ; then
     . "$cinecli_path/scripts/elcairo_notify"
 fi
 ```
+
 The conditional here is just to not break the `.profile` loading if you don't have cinecli anymore in that path.
 
+**And there you have it! You will be notified with today's movie shows of el cairo when you login to your computer.**
+
+-----------------------------------------------------------
 ##### More info:
 
 ```shell
