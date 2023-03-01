@@ -24,6 +24,7 @@ The conditional here is just to not break the `.profile` loading if you don't ha
 -----------------------------------------------------------
 ##### More info:
 
+The script:
 ```shell
 elcairo_delay=2
 elcairo_movies_today=$(python3 "$cinecli_path/cinecli.py" --no_extra_info elcairo today)
@@ -33,7 +34,7 @@ elcairo_movies_today=$(python3 "$cinecli_path/cinecli.py" --no_extra_info elcair
     else
         echo "  No movies today 😔";
     fi &&
-        echo '"' ) | at "now + $elcairo_delay minutes") > /dev/null 2>1
+        echo '"' ) | at "now + $elcairo_delay minutes") > /dev/null 2>&1
 ```
 
 This assumes that you set the `$cinecli_path` variable as shown in the lines above.
