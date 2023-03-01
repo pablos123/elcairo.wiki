@@ -19,7 +19,7 @@ fi
 
 The conditional here is just to not break the `.profile` loading if you don't have cinecli anymore in that path.
 
-**And there you have it! You will be notified with today's movie shows of el cairo when you login to your computer.**
+**And there you have it! You will be notified with today's movie shows of El Cairo when you login to your computer.**
 
 -----------------------------------------------------------
 ##### More info:
