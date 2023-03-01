@@ -2,7 +2,7 @@ You can get notified using your Linux machine.
 
 There's a script in the cinecli repo to help you do it.
 
-### Dependencies:
+#### Dependencies:
 ```terminal
 sudo apt install libnotify-bin
 ```
@@ -18,7 +18,7 @@ fi
 ```
 The conditional here is just to not break the `.profile` loading if you don't have cinecli anymore in that path.
 
-## The script:
+##### More info:
 
 ```shell
 elcairo_delay=2
