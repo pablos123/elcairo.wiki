@@ -41,7 +41,7 @@ This assumes that you set the `$cinecli_path` variable as shown in the lines abo
 
 The script sends a notification two minutes after you login to your computer (graphically). I don't know the behaviour in a tty.
 
-Is important to change `.profile` for to achieve this, because, for example, `.bash_profile` is not readed by `i3` or `gnome`, `cinnamon`, etc. is only readed by bash when there is a login shell (`ssh`, `tty`, etc).
+Is important to change `.profile` to achieve this, because, for example, `.bash_profile` is not readed by `i3` or `gnome`, `cinnamon`, etc. is only readed by bash when there is a login shell (`ssh`, `tty`, etc).
 
 `.profile` is shell, not bash so, for example, you cannot do `[[` in the if statement.
 
