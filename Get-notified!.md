@@ -27,7 +27,7 @@ The conditional here is just to not break the `.profile` loading if you don't ha
 The script:
 ```shell
 elcairo_delay=2
-elcairo_movies_today=$(python3 "$cinecli_path/cinecli.py" --no_extra_info elcairo today)
+elcairo_movies_today=cinecli --no_extra_info elcairo today)
 ( ( echo "notify-send --icon=$cinecli_path/icons/elcairo.png --expire-time=600000 \"📽️ El Cairo movies today 📽️\" \"" &&
     if [ -n "$elcairo_movies_today" ]; then
         echo "$elcairo_movies_today";
