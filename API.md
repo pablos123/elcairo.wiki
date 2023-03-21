@@ -1,8 +1,6 @@
 # Overview
 
-Each cinema is a click command and and a group of click commands.
-
-Each cinema's API will return a json of this kind:
+El Cairo's API is implemented downloading and reading an .ics file. This is slow but I learned doing it, and I think was the easiest way.
 
 ```yml
 {
@@ -23,12 +21,6 @@ Each cinema's API will return a json of this kind:
   }
 }
 ```
-
-## El Cairo
-
-El Cairo's API is implemented downloading and reading an .ics file. This is slow but I learned doing it, and I think was the easiest way.
-
-### Methods
 
 ### Example output
 ```yml
