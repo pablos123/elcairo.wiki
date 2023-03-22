@@ -7,11 +7,13 @@ sudo apt install libnotify-bin
 Then you can add the next lines in your `~/.profile` file.
 
 ```shell
+if [ -n "$(which cinecli)"] ; then
 elcairo_delay=2
 elcairo_movies_today=$(cinecli --no_extra_info today)
 ( (echo "notify-send --expire-time=600000 \"📽️ El Cairo movies today 📽️\" \"" &&
 echo "$elcairo_movies_today" &&
 echo '"') | at "now + $elcairo_delay minutes") > /dev/null 2>&1
+fi
 ```
 
 **And there you have it! You will be notified with today's movie shows of El Cairo when you login to your computer.**
