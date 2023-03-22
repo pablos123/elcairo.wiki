@@ -9,14 +9,34 @@ Then you can add the next lines in your `~/.profile` file.
 ```shell
 if [ -n "$(which cinecli)" ] ; then
 elcairo_delay=2
-elcairo_movies_today=$(cinecli --no_extra_info today)
+
+elcairo_movies_today=$(cinecli --no_separator --no_extra_info today)
 ( (echo "notify-send --expire-time=600000 \"📽️ El Cairo movies today 📽️\" \"" &&
 echo "$elcairo_movies_today" &&
 echo '"') | at "now + $elcairo_delay minutes") > /dev/null 2>&1
+
+if [ "$(date +'%A')" = "Monday" ] ; then
+week_movies=$(cinecli --no_separator --no_extra_info week)
+( (echo "notify-send --expire-time=600000 \"📽️ El Cairo movies this week 📽️\" \"" &&
+echo "$week_movies" &&
+echo '"') | at "now + $elcairo_delay minutes") > /dev/null 2>&1
+fi
+
+if [ "$(date +'%A')" = "Friday" ] ; then
+weekend_movies=$(cinecli --no_separator --no_extra_info weekend)
+( (echo "notify-send --expire-time=600000 \"📽️ El Cairo movies this weekend 📽️\" \"" &&
+echo "$weekend_movies" &&
+echo '"') | at "now + $elcairo_delay minutes") > /dev/null 2>&1
+fi
+
 fi
 ```
 
-**And there you have it! You will be notified with today's movie shows of El Cairo when you login to your computer.**
+**And there you have it!**
+
+- You will be notified with today's movie shows of El Cairo when you login to your computer.
+- You will be notified with week's movie shows when you login to your computer on monday.
+- You will be notified with weekend's movie shows when you login to your computer on friday.
 
 ---
 ##### More info
