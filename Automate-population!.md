@@ -26,10 +26,12 @@ This will create a job that runs every 10 days with a delay of 1 minute + a rand
 Then add the next line to your `.profile`:
 
 ```shell
+if [ -d "$HOME/.local/etc/" ] && [ -f "$HOME/.local/etc/anacrontab" ] && [ -d "$HOME/.local/etc/spool/" ] ; then
 anacron -t "$HOME/.local/etc/anacrontab" -S "$HOME/.local/etc/spool/"
+fi
 ```
 
-You can have this inside an if statement if you use anacron just for cinecli. Like I show in [Get notified!](https://github.com/pablos123/cinecli/wiki/Get-notified!)
+You can have this inside another if statement if you use anacron just for cinecli. Like I show in [Get notified!](https://github.com/pablos123/cinecli/wiki/Get-notified!)
 
 ---
 ##### More info
