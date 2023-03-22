@@ -25,9 +25,13 @@ This will create a job that runs every 10 days with a delay of 1 minute + a rand
 
 Then add the next line to your `.profile`:
 
-```terminal
-anacron -t ~/.local/etc/anacrontab -S ~/.local/etc/spool/
+```shell
+anacron -t "$HOME/.local/etc/anacrontab" -S "$HOME/.local/etc/spool/"
 ```
+
+You can have this inside an if statement if you use anacron just for cinecli. Like I show in ![Get notified!](https://github.com/pablos123/cinecli/wiki/Get-notified!)
+
+
 ---
 ##### More info
 https://linux.die.net/man/8/anacron
