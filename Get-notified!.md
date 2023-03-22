@@ -1,4 +1,4 @@
-#### Dependencies:
+#### Dependencies
 ```terminal
 sudo apt install libnotify-bin
 ```
