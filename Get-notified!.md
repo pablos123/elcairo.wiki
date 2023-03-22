@@ -38,6 +38,7 @@ fi
 - You will be notified with week's movie shows when you login to your computer on monday.
 - You will be notified with weekend's movie shows when you login to your computer on friday.
 
+> The name of the day returned by the formatter in the `date` command depends on the locale!
 ---
 ##### More info
 
