@@ -1,7 +1,3 @@
-You can get notified using your Linux machine.
-
-There's a script in the cinecli repo to help you do it.
-
 #### Dependencies:
 ```terminal
 sudo apt install libnotify-bin
