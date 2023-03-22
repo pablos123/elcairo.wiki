@@ -18,7 +18,7 @@ RANDOM_DELAY=5
 
 #Cinecli database population
 # period in days   delay in minutes   job-identifier   command
-10    1    cinecli.populate   cinecli database populate
+10    1    cinecli.populate   cinecli database --silent populate
 ```
 
 This will create a job that runs every 10 days with a delay of 1 minute + a random delay of 5 minutes, the name of the job is 'cinecli.populate' and the last strings are the command itself.
