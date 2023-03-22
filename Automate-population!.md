@@ -29,7 +29,7 @@ Then add the next line to your `.profile`:
 anacron -t "$HOME/.local/etc/anacrontab" -S "$HOME/.local/etc/spool/"
 ```
 
-You can have this inside an if statement if you use anacron just for cinecli. Like I show in ![Get notified!](https://github.com/pablos123/cinecli/wiki/Get-notified!)
+You can have this inside an if statement if you use anacron just for cinecli. Like I show in [Get notified!](https://github.com/pablos123/cinecli/wiki/Get-notified!)
 
 
 ---
