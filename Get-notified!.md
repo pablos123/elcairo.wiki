@@ -16,12 +16,12 @@ echo '"') | at "now + $elcairo_delay minutes") > /dev/null 2>&1
 
 **And there you have it! You will be notified with today's movie shows of El Cairo when you login to your computer.**
 
------------------------------------------------------------
-##### More info:
+---
+##### More info
 
 The script sends a notification two minutes after you login to your computer (graphically). I don't know the behaviour in a tty.
 
 Is important to change `.profile` to achieve this, because, for example, `.bash_profile` is not readed by `i3` or `gnome`, `cinnamon`, etc. is only readed by bash when there is a login shell (`ssh`, `tty`, etc).
 
-`.profile` is shell, not bash so, for example, you cannot do `[[` in the if statement.
+`.profile` is shell, not bash so, for example, you cannot do `[[` in an if statement.
 
