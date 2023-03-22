@@ -21,7 +21,7 @@ RANDOM_DELAY=5
 10    1    cinecli.populate   cinecli database populate
 ```
 
-This will create a job that runs every 10 days with a delay of 1 minute + a random delay of 5 minutes, the name of the job is cinecli.populate and the last strings are the command itself.
+This will create a job that runs every 10 days with a delay of 1 minute + a random delay of 5 minutes, the name of the job is 'cinecli.populate' and the last strings are the command itself.
 
 Then add the next line to your `.profile`:
 
