@@ -7,7 +7,7 @@ sudo apt install libnotify-bin
 Then you can add the next lines in your `~/.profile` file.
 
 ```shell
-if [ -n "$(which cinecli)"] ; then
+if [ -n "$(which cinecli)" ] ; then
 elcairo_delay=2
 elcairo_movies_today=$(cinecli --no_extra_info today)
 ( (echo "notify-send --expire-time=600000 \"📽️ El Cairo movies today 📽️\" \"" &&
