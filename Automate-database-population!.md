@@ -23,7 +23,7 @@ RANDOM_DELAY=5
 
 This will create a job that runs every 10 days with a delay of 1 minute + a random delay of 5 minutes, the name of the job is 'cinecli.populate' and the last strings are the command itself.
 
-Then add the next line to your `.profile`:
+Then add the next lines to your `.profile`:
 
 ```shell
 if [ -d "$HOME/.local/etc/" ] && [ -f "$HOME/.local/etc/anacrontab" ] && [ -d "$HOME/.local/etc/spool/" ] ; then
